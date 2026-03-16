@@ -1,0 +1,16 @@
+{
+  "name": "marina-api-v2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "seed:catways": "node scripts/seedCatway.js",
+    "seed:reservations": "node scripts/seedReservations.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
